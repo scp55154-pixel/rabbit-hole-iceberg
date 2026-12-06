@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="仿照「中文兔子洞冰山图」做的补遗站点：收录原图 1488 条之外、与中文或中文文化圈相关、却够格进冰山的冷门词条。每条附释义与可点开的证据链接，按八个层级由浅入深。" />
+<title>中文兔子洞冰山图 · 补遗卷</title>
+<link rel="icon" type="image/svg+xml" href="assets/iceberg.svg" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip" href="#tier-1">跳到冰山图</a>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="ice" x1="0" y1="0" x2="0.4" y2="1">
+          <stop offset="0" stop-color="#eaf6ff" /><stop offset="0.45" stop-color="#9fd8ee" />
+          <stop offset="0.75" stop-color="#3d7fa8" /><stop offset="1" stop-color="#0a0c10" />
+        </linearGradient>
+      </defs>
+      <path d="M32 4 L48 18 L56 34 L44 44 L46 58 L32 52 L18 60 L20 44 L8 34 L16 18 Z" fill="url(#ice)" />
+      <path d="M32 4 L38 22 L32 50 L26 22 Z" fill="#fff" opacity="0.35" />
+      <line x1="2" y1="34" x2="62" y2="34" stroke="#7fb2ff" stroke-width="2" stroke-dasharray="4 3" opacity="0.75" />
+    </svg>
+    <div>
+      中文兔子洞冰山图 · 补遗卷
+      <small>ICEBERG SUPPLEMENT</small>
+    </div>
+  </div>
+
+  <div class="searchwrap">
+    <span class="ico">⌕</span>
+    <input id="search" type="search" placeholder="搜索词条、关键词、释义…（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索词条" />
+    <button class="clear" id="search-clear" title="清空搜索" aria-label="清空搜索">✕</button>
+  </div>
+
+  <button class="pill-btn" id="btn-random" title="随机跳到一条">🎲 随机</button>
+  <a class="pill-btn" href="handbook.html" title="收录标准与分层说明">手册</a>
+
+  <div class="tierjump">
+    <button class="pill-btn" id="btn-tierjump" aria-haspopup="true">层级 ▾</button>
+    <div class="menu" id="tier-menu" role="menu"></div>
+  </div>
+</header>
+
+<div class="filters" id="filters" role="toolbar" aria-label="分类筛选"></div>
+
+<main>
+  <section class="masthead">
+    <div class="kick">CHINESE ODDITIES ICEBERG · SUPPLEMENT</div>
+    <h1>中文兔子洞冰山图 · 补遗</h1>
+    <p>
+      原站「<a href="https://iceberg.hezihezi.com/" target="_blank" rel="noopener noreferrer">中文兔子洞冰山图</a>」是一张集体创作的冰山，已收录 1488 条、八个层级、十五个分类。
+      这一卷是它的<strong>补遗</strong>：只收那些<strong>必须与中文或中文文化圈有关</strong>（大陆、港澳台、新马华人社群，或以中文文本、中文网络为载体）、
+      却因为不够"广为人知"或还没被整理而落选的条目 —— 猫脸老太太、北京 375 路那类全民都听过的，这里基本不收。
+    </p>
+    <p style="color:var(--fg-40);font-size:12px">
+      每条都写明它是什么、怪在哪里、目前的定论或争议，并附上<strong>可点开的证据链接与原文摘句</strong>。越往下越冷、越偏、越难查证。
+      原站的边界照旧：不侵害个人隐私、不谈过重的政治、不做血腥与色情猎奇。图中所列个人与机构，请勿联系、骚扰或攻击。
+    </p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <div id="tiers"></div>
+
+  <div class="empty-state" id="empty" hidden>
+    没有匹配的词条。试试别的关键词，或<b>清空搜索</b>。
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>这一卷是什么</h3>
+        <p>
+          一个公开在线的补遗站点，结构与视觉仿照
+          <a href="https://iceberg.hezihezi.com/" target="_blank" rel="noopener noreferrer">iceberg.hezihezi.com</a>，
+          但内容与那张图没有从属关系，也不是官方续作。词条均为独立查证后撰写，证据链接指向公开可访问的来源。整站是纯静态页，不采集任何访问数据。
+        </p>
+      </div>
+      <div>
+        <h3>怎么读</h3>
+        <p>
+          悬停看摘要，点击开详情。图层从「水面」一路沉到「冰床」。<br />
+          键盘：<code>/</code> 搜索，<code>Esc</code> 关闭，<code>←</code> <code>→</code> 在详情里翻相邻词条。
+        </p>
+      </div>
+      <div>
+        <h3>收录标准</h3>
+        <p>
+          ① 有可查证的公开来源与摘句；② 原图未收录或未以该名称收录；③ 与中文或中文文化圈有关；
+          ④ 属于怪谈、都市传说、未解之谜、民俗方术、边缘科学、志怪文献、诡异创作物之一；⑤ 不涉隐私侵害、过度血腥、色情与敏感政治。
+        </p>
+      </div>
+    </div>
+    <div class="fine">
+      <span id="footmeta"></span><br />
+      作者：☯️Lain☯️　·　本卷为民间整理，非原站官方续作；引用以链接原文为准
+    </div>
+  </div>
+</footer>
+
+<div class="backdrop" id="backdrop"></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <div class="drawer-head" id="drawer-head">
+    <div class="d-crumbs" id="drawer-crumbs"></div>
+    <h2 id="drawer-title"></h2>
+    <div class="d-kw" id="drawer-kw"></div>
+    <button class="close-btn" id="drawer-close" aria-label="关闭">✕</button>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot">
+    <span style="font-size:11.5px;color:var(--fg-40)" id="drawer-pos"></span>
+    <div class="navbtns">
+      <button class="pill-btn" id="prev-btn">← 上一个</button>
+      <button class="pill-btn" id="next-btn">下一个 →</button>
+    </div>
+  </div>
+</aside>
+
+<div class="depth-rail" id="depth-rail" aria-label="层级导航"></div>
+
+<div class="hovercard" id="hovercard" role="tooltip"></div>
+
+<div class="fab">
+  <button id="fab-top" title="回到水面" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
