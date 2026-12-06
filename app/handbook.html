@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>手册 · 中文兔子洞冰山图 补遗卷</title>
+<link rel="icon" type="image/svg+xml" href="assets/iceberg.svg" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="ice" x1="0" y1="0" x2="0.4" y2="1">
+          <stop offset="0" stop-color="#eaf6ff" /><stop offset="0.45" stop-color="#9fd8ee" />
+          <stop offset="0.75" stop-color="#3d7fa8" /><stop offset="1" stop-color="#0a0c10" />
+        </linearGradient>
+      </defs>
+      <path d="M32 4 L48 18 L56 34 L44 44 L46 58 L32 52 L18 60 L20 44 L8 34 L16 18 Z" fill="url(#ice)" />
+      <path d="M32 4 L38 22 L32 50 L26 22 Z" fill="#fff" opacity="0.35" />
+    </svg>
+    <div>中文兔子洞冰山图 · 补遗卷<small>HANDBOOK</small></div>
+  </div>
+  <a class="pill-btn" href="index.html">← 回到冰山图</a>
+  <a class="pill-btn" href="https://iceberg.hezihezi.com/" target="_blank" rel="noopener noreferrer">◇ 原站</a>
+</header>
+
+<main class="handbook">
+  <h1>手册</h1>
+  <p class="lead">
+    这一卷是「<a href="https://iceberg.hezihezi.com/" target="_blank" rel="noopener noreferrer">中文兔子洞冰山图</a>」的补遗。
+    原图社区共建、收录 1488 条、分八层十五类；本卷不重复收录，只补那些<b>够格却没进去</b>的条目。
+    下面说明本卷的取舍、分层逻辑、分类口径，以及每条证据是怎么来的。
+  </p>
+
+  <h2>一 · 收录标准</h2>
+  <p class="lead" style="margin-bottom:14px">
+    五条同时满足才收：<br />
+    ① <b>有可查证的公开来源</b>——中文维基百科、官方通报、主流媒体、博物馆与考古机构、学术论文、档案与出版物；<br />
+    ② <b>原图未收录</b>——包括未以该名称、该并合形式收录；个别词条在原图中仅作为长词条的一部分出现，本卷不再单列；<br />
+    ③ <b>必须与中文或中文文化圈有关</b>——中国大陆、港澳台、新马泰华人社群，或以中文文本、中文网络为载体；纯属外国且已在中文互联网高度普及的（如开膛手杰克、罗斯威尔、百慕大三角）不收；<br />
+    ④ <b>属于怪谈、都市传说、超自然事件、未解之谜、民俗方术、边缘科学、志怪文献、诡异创作物之一</b>，且<b>越深越冷</b>——猫脸老太太、北京 375 路、双鱼玉佩这类全民梗原则上不进第一层；<br />
+    ⑤ <b>不侵害个人隐私、不涉过重的政治、不做过度血腥与色情猎奇</b>——真实案件只写案件轮廓与影响，不写作案细节。
+  </p>
+
+  <h2>二 · 八个层级</h2>
+  <p class="lead" style="margin-bottom:14px">
+    分层只表示「冷门与诡异的程度」，不代表价值高低；同一层内顺序不排序。越往下，能独立查询的信息越少，需要的前置知识越多。
+  </p>
+  <div class="tiers" id="tiers"></div>
+
+  <h2>三 · 十五个分类</h2>
+  <p class="lead" style="margin-bottom:14px">分类口径沿用原图手册的界定，并按本卷实际收录做了少量补注。</p>
+  <div class="catlist" id="cats"></div>
+
+  <h2>四 · 证据怎么用</h2>
+  <p class="lead">
+    每条词条都带 2–4 条证据，字段为：来源名、来源类型（wiki / official / media / academic / book / archive / blog）、原文摘句、可直接点开的链接。
+    「原文摘句」是从该来源正文中摘出的句子，用于说明这条证据究竟支撑了什么；它不代表该来源全文的观点。
+    摘句在录入时与来源正文核对过；若来源页面改版或删除，以链接原文为准。
+    如果同一事实存在官方结论与民间质疑并存的情况，词条释义会把两方都写出来，而不是只取一方。
+  </p>
+
+  <h2>五 · 免责与边界</h2>
+  <p class="lead">
+    本卷是民间整理，不是学术出版物，也不是原站的官方续作。词条解释为编者综合来源后的转述，可能有遗漏或过时。
+    图中列出的个人、商家与线下机构，请勿据此联系、骚扰或攻击。涉及在世个人的案件，只保留公共报道中已有的信息。
+  </p>
+
+  <h2>六 · 作者与版权</h2>
+  <p class="lead">
+    本卷由 <b>☯️Lain☯️</b> 整理、撰写与维护，源码托管在 GitHub 上。
+    词条释义与本站代码可自由引用与转载，请注明作者与来源；证据链接指向的第三方内容，版权归各来源所有。
+    若发现某条释义有误、链接失效，或认为某条不应收录，欢迎在仓库提 issue。
+  </p>
+
+  <p class="lead" style="margin-top:40px;color:var(--fg-25)"><span id="footmeta"></span><br />作者：☯️Lain☯️</p>
+</main>
+
+<script>
+(async () => {
+  const CATEGORIES = {
+    'urban-legend': ['都市传说・超自然事件', '#ff7a1a', '以现代日常为背景、情节怪诞的短篇民间故事，以及超出自然法则与科学解释的现象、个人超常体验。'],
+    'haunted-place': ['鬼宅・异常地点', '#a78bfa', '传有灵异现象、闹鬼传闻或发生过离奇事件的地点；主体为不可移动的建筑或地点本身者归此。'],
+    'true-crime': ['真实犯罪・事故', '#f87171', '真实发生且其中有关键离奇之处的刑事案件，以及并非犯罪的离奇事故。'],
+    'cryptid': ['未确认生物', '#4ade80', '有现代目击、但未被主流科学界证实存在的生物；仅见于古籍而存在物种猜想者亦归此。'],
+    'folklore': ['民俗・信仰・方术', '#f5b93f', '各地民族的民俗信仰、宗教仪式、术数文化与神秘习俗，包括新近创造的传统；已被认定为邪教组织者移入真实犯罪类。'],
+    'fringe-science': ['边缘科学・伪科学', '#2dd4bf', '游离于主流自然科学体系之外的理论、假说、技术与研究方向，包括曾受支持而后被推翻者。'],
+    'internet-oddity': ['网络怪谈・奇闻', '#60a5fa', '存在于互联网的恐怖故事与奇特内容；完全以互联网为载体的项目归此。'],
+    'hoax': ['骗局・营销・谣言', '#fb7185', '来源明确的骗局、营销与谣言；与都市传说之分野在于是否有确定源头。'],
+    'mythology': ['神话・志怪・传奇', '#c084fc', '神话系统中的形象与母题，以及历代志怪、传奇、神仙传记文献（含佚书与辑本）。'],
+    'prophecy': ['预言・谶纬', '#facc15', '对未来的预测：古代谶纬之书、托名碑记，以及现代互联网上的预言者与预言文本。'],
+    'historical-mystery': ['历史疑案・假说', '#9db4cc', '史料留有空白或矛盾、至今聚讼不已的历史事件，以及对它的另类解释。'],
+    'psycho-social': ['心理・社会现象', '#34d399', '并非超自然、却难以彻底解释的集体行为、错觉、谣言传播与社会恐慌。'],
+    'mystic-object': ['神秘内容・物件・现象', '#e879f9', '无法释读的文字与符号、用途不明的器物、来历不明的自然现象。'],
+    'conspiracy': ['阴谋论・边缘理论', '#fb923c', '主张存在暗中勾结、刻意隐瞒真相、操纵局势之群体的理论，以及对主流人文学的另类解释。'],
+    'art-creation': ['艺术・创作物', '#38bdf8', '带有神秘、诡异、恐怖元素的创作物；只有明确自我标榜为创作物者归此。']
+  };
+
+  let data = null;
+  try { data = await (await fetch('data/entries.json', { cache: 'no-cache' })).json(); } catch (_) {}
+
+  const TIER_NOTE = {};
+  if (data) {
+    for (const t of data.tiers) TIER_NOTE[t.tier] = t;
+  }
+
+  if (data) {
+    document.getElementById('tiers').innerHTML = data.tiers.map((t) =>
+      `<div class="tierrow"><b>第 ${t.tier} 层</b><span class="dep">${escapeHtml(t.depth || '')}</span><span><strong style="color:var(--fg)">${escapeHtml(t.name)}</strong>（${t.entries.length} 条）—— ${escapeHtml(t.note || '')}</span></div>`
+    ).join('');
+    document.getElementById('footmeta').textContent =
+      `补遗 ${data.tiers.reduce((a, b) => a + b.entries.length, 0)} 条 · 证据 ${data.tiers.reduce((a, t) => a + t.entries.reduce((x, e) => x + (e.evidence || []).length, 0), 0)} 条 · 数据版本 ${(data.meta && data.meta.version) || '—'}`;
+  }
+
+  function countCat(d, k) {
+    let n = 0;
+    for (const t of d.tiers) for (const e of t.entries) if (e.category === k) n++;
+    return n ? n + ' 条' : '';
+  }
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  document.getElementById('cats').innerHTML = Object.entries(CATEGORIES).map(([k, v]) =>
+    `<div class="catrow"><div class="nm"><i style="background:${v[1]}"></i>${v[0]}<span style="margin-left:auto;font-size:11px;color:var(--fg-40)">${data ? countCat(data, k) : ''}</span></div><div class="ds">${v[2]}</div></div>`
+  ).join('');
+})();
+</script>
+</body>
+</html>
